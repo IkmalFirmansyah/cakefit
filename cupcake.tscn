@@ -1,13 +1,42 @@
 [gd_scene format=3 uid="uid://d07tieerju5se"]
 
 [ext_resource type="Script" uid="uid://dnsdry11nmmb7" path="res://cupcake.gd" id="1_ukloy"]
+[ext_resource type="FontFile" uid="uid://dg4a2fy7mdhfp" path="res://Assets/04b_30/04B_30__.TTF" id="2_xtrhd"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_c6hvx"]
 
 [node name="Cupcake" type="Panel" unique_id=1686484846]
 offset_right = 120.0
-offset_bottom = 80.0
+offset_bottom = 108.0
+theme_override_styles/panel = SubResource("StyleBoxEmpty_c6hvx")
 script = ExtResource("1_ukloy")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1050937081]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Panel" type="Panel" parent="." unique_id=1881059949]
+modulate = Color(8.961672, 6.144511, 3.46821, 1)
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -39.0
+offset_bottom = 4.0
+grow_horizontal = 2
+grow_vertical = 0
 
 [node name="Label" type="Label" parent="." unique_id=1385015512]
 layout_mode = 0
-offset_right = 40.0
-offset_bottom = 23.0
+offset_top = 85.0
+offset_right = 120.0
+offset_bottom = 112.0
+theme_override_fonts/font = ExtResource("2_xtrhd")

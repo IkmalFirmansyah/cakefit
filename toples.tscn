@@ -1,11 +1,30 @@
 [gd_scene format=3 uid="uid://c4lg4hsr8ye7l"]
 
 [ext_resource type="Script" uid="uid://c0wet1itconok" path="res://toples.gd" id="1_d6b8t"]
+[ext_resource type="Texture2D" uid="uid://dmyvl365qf6r1" path="res://Assets/toples_kosong.png" id="2_nekyd"]
+[ext_resource type="FontFile" uid="uid://dg4a2fy7mdhfp" path="res://Assets/04b_30/04B_30__.TTF" id="3_rvlbg"]
 
 [node name="Jar" type="Panel" unique_id=1998803485]
 offset_right = 200.0
 offset_bottom = 240.0
 script = ExtResource("1_d6b8t")
+
+[node name="Gambar" type="TextureRect" parent="." unique_id=275571713]
+layout_mode = 0
+offset_left = -1.0
+offset_top = 63.0
+offset_right = 194.0
+offset_bottom = 238.0
+texture = ExtResource("2_nekyd")
+
+[node name="Isi" type="Control" parent="." unique_id=599090959]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
 
 [node name="NamaLabel" type="Label" parent="." unique_id=1543669077]
 layout_mode = 0
@@ -13,6 +32,7 @@ offset_left = 10.0
 offset_top = 10.0
 offset_right = 61.0
 offset_bottom = 33.0
+theme_override_fonts/font = ExtResource("3_rvlbg")
 text = "Toples 1"
 
 [node name="SisaLabel" type="Label" parent="." unique_id=150072075]
@@ -21,4 +41,5 @@ offset_left = 87.0
 offset_top = 10.0
 offset_right = 183.0
 offset_bottom = 33.0
+theme_override_fonts/font = ExtResource("3_rvlbg")
 text = "Sisa: 256 MB"

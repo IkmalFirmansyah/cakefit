@@ -23,6 +23,18 @@ var cupcake_aktif = null
 func data() -> Dictionary:
 	return LEVELS[level_sekarang]
 
+static func cari_gambar(nama_file: String, sesi: int) -> Texture2D:
+	var folder = "res://Assets/level%d/" % (level_sekarang + 1)
+	var kandidat = [
+		folder + "sesi%d_%s" % [sesi, nama_file],
+		folder + nama_file,
+		"res://Assets/" + nama_file,
+	]
+	for path in kandidat:
+		if ResourceLoader.exists(path):
+			return load(path)
+	return null
+
 func algo() -> String:
 	return data()["fase"][fase]
 
@@ -57,7 +69,6 @@ func _ready() -> void:
 		add_child(jar)
 		jar.position = Vector2(awal + i * 240, 200)
 		jar.atur("Toples %d" % (i + 1), toples[i])
-		jar.position.y = 480 - jar.size.y
 		jar.diletakkan.connect(_on_diletakkan)
 		daftar_jar.append(jar)
 	mulai_fase()
@@ -75,6 +86,7 @@ func mulai_fase() -> void:
 	sisa = data()["toples"].duplicate()
 	for i in daftar_jar.size():
 		daftar_jar[i].atur_sisa(sisa[i])
+		daftar_jar[i].kosongkan(fase + 1)
 	nomor_proses = 0
 	tampil_cupcake()
 	info("Seret cupcake ke toples yang benar")
@@ -82,8 +94,8 @@ func mulai_fase() -> void:
 func tampil_cupcake() -> void:
 	cupcake_aktif = CUPCAKE.instantiate()
 	add_child(cupcake_aktif)
-	cupcake_aktif.position = Vector2(580, 520)
-	cupcake_aktif.atur("P%d" % (nomor_proses + 1), data()["proses"][nomor_proses])
+	cupcake_aktif.position = Vector2(550, 510)
+	cupcake_aktif.atur("P%d" % (nomor_proses + 1), data()["proses"][nomor_proses], fase + 1)
 
 func _on_diletakkan(jar, data_drag) -> void:
 	var ukuran = data_drag["ukuran"]
@@ -94,6 +106,7 @@ func _on_diletakkan(jar, data_drag) -> void:
 		return
 	sisa[tujuan] -= ukuran
 	jar.atur_sisa(sisa[tujuan])
+	jar.atur_isi(nomor_proses + 1, fase + 1)
 	cupcake_aktif.queue_free()
 	nomor_proses += 1
 	if nomor_proses < data()["proses"].size():
