@@ -28,7 +28,7 @@ static func cari_gambar(nama_file: String, sesi: int) -> Texture2D:
 	var kandidat = [
 		folder + "sesi%d_%s" % [sesi, nama_file],
 		folder + nama_file,
-		"res://Assets/" + nama_file,
+		"res://Assets/ui/" + nama_file,
 	]
 	for path in kandidat:
 		if ResourceLoader.exists(path):

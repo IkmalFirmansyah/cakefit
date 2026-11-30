@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://d07tieerju5se"]
 
 [ext_resource type="Script" uid="uid://dnsdry11nmmb7" path="res://cupcake.gd" id="1_ukloy"]
-[ext_resource type="FontFile" uid="uid://dg4a2fy7mdhfp" path="res://Assets/04b_30/04B_30__.TTF" id="2_xtrhd"]
+[ext_resource type="FontFile" uid="uid://dg4a2fy7mdhfp" path="res://Assets/font/04B_30__.TTF" id="2_xtrhd"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_c6hvx"]
 

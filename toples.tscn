@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://c4lg4hsr8ye7l"]
 
 [ext_resource type="Script" uid="uid://c0wet1itconok" path="res://toples.gd" id="1_d6b8t"]
-[ext_resource type="Texture2D" uid="uid://dmyvl365qf6r1" path="res://Assets/toples_kosong.png" id="2_nekyd"]
-[ext_resource type="FontFile" uid="uid://dg4a2fy7mdhfp" path="res://Assets/04b_30/04B_30__.TTF" id="3_rvlbg"]
+[ext_resource type="Texture2D" uid="uid://dmyvl365qf6r1" path="res://Assets/ui/toples_kosong.png" id="2_nekyd"]
+[ext_resource type="FontFile" uid="uid://dg4a2fy7mdhfp" path="res://Assets/font/04B_30__.TTF" id="3_rvlbg"]
 
 [node name="Jar" type="Panel" unique_id=1998803485]
 offset_right = 200.0
