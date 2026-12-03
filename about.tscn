@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://d2b035sojg1lu"]
 
 [ext_resource type="Script" uid="uid://lil4bh3obsvl" path="res://about.gd" id="1_k56y8"]
-[ext_resource type="Texture2D" uid="uid://b4npqmy7dp8g6" path="res://Assets/ui/Tampilan About REVISI.png" id="2_k56y8"]
+[ext_resource type="Texture2D" uid="uid://dxbldcfwwjfp6" path="res://Assets/ui/REVISI 2 TAMPILAN ABOUT.png" id="2_k56y8"]
 [ext_resource type="Texture2D" uid="uid://cxqkspysgcvcd" path="res://Assets/ui/Button Back.png" id="3_h6umi"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_rceul"]
@@ -37,8 +37,8 @@ expand_mode = 1
 layout_mode = 0
 offset_left = 173.0
 offset_top = 617.0
-offset_right = 353.82
-offset_bottom = 667.0
+offset_right = 378.0
+offset_bottom = 679.0
 texture = ExtResource("3_h6umi")
 expand_mode = 1
 
@@ -46,8 +46,8 @@ expand_mode = 1
 layout_mode = 0
 offset_left = 174.0
 offset_top = 616.0
-offset_right = 352.0
-offset_bottom = 667.0
+offset_right = 379.0
+offset_bottom = 682.0
 theme_override_styles/normal = SubResource("StyleBoxEmpty_rceul")
 theme_override_styles/pressed = SubResource("StyleBoxEmpty_pp48r")
 theme_override_styles/hover = SubResource("StyleBoxEmpty_4jyoo")
