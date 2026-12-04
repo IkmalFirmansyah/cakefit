@@ -42,21 +42,20 @@ Buka Godot, pilih **Import**, arahkan ke file `project.godot` di folder `cakefit
 
 | No | Nama | NPM | Peran |
 |:-:|---|---|---|
-| 1 | Aulia Nur Majid (Ketua) | 257006111029 | Design, pembuatan laporan dan slide presentasi |
-| 2 | Ikmal Firmansyah | 257006111013 | Game development, pembuatan video demo |
-| 3 | Zahra Rahma Husnia | 257006111030 | Design, pembuatan laporan |
-| 4 | Natasya Ibnaty Salsabila | 257006111033 | Design, pembuatan laporan |
-| 5 | Akmal Rijaludin | 257006111043 | Game development, pembuatan video demo |
-| 6 | Farrel Adelard Vicksian | 257006111044 | Game development, pengujian, musik latar, video demo |
+| 1 | Aulia Nur Majid | 257006111029 | Design, Pembuatan Laporan |
+| 2 | Ikmal Firmansyah | 257006111013 | Game Development, Pembuatan Video Demo |
+| 3 | Zahra Rahma Husnia | 257006111030 | Design, Pembuatan Laporan |
+| 4 | Natasya Ibnaty Salsabila | 257006111033 | Design, Pembuatan Laporan |
+| 5 | Akmal Rijaludin | 257006111043 | Game Development, Pembuatan Video Demo |
+| 6 | Farrel Adelard Vicksian | 257006111044 | Game Development, Pembuatan Video Demo |
 
 Rincian kontribusi lengkap ada di laporan proyek dan riwayat commit repositori.
 
 ## Tautan
 
 - Video demo: [Google Drive](https://drive.google.com/drive/folders/15-tY1hfX40e0rMLcfLfdSRBLMPauzUis)
-- Laporan proyek: `[isi tautan]`
 
 ## Lisensi dan Penggunaan AI
 
-- Menggunakan Godot Engine (MIT) dan font 04B_30. Musik latar: `[isi sumber]`.
+- Menggunakan Godot Engine (MIT) dan font 04B_30. Musik latar dibuat menggunakan AI generatif (Gemini).
 - Aset visual dirancang dengan Figma dan sebagian dibantu AI generatif (ChatGPT, Gemini). AI juga dipakai untuk membantu debugging dan merapikan laporan.
